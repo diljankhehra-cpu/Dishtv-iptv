@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><tv>
 <channel id="sonypal.in"><display-name>Sony Pal</display-name></channel>
-<programme start="20261129233104 +0530" stop="20261130000104 +0530" channel="sonypal.in">
+<programme start="20261130051539 +0530" stop="20261130054539 +0530" channel="sonypal.in">
 <title>Taarak Mehta Ka Ooltah Chashmah</title><category>Comedy</category></programme>
-<programme start="20261130000104 +0530" stop="20261130003104 +0530" channel="sonypal.in">
+<programme start="20261130054539 +0530" stop="20261130061539 +0530" channel="sonypal.in">
 <title>Crime Patrol</title><category>Crime</category></programme>
-<programme start="20261130003104 +0530" stop="20261130010104 +0530" channel="sonypal.in">
+<programme start="20261130061539 +0530" stop="20261130064539 +0530" channel="sonypal.in">
 <title>Mere Sai</title><category>Drama</category></programme>
-<programme start="20261130010104 +0530" stop="20261130013104 +0530" channel="sonypal.in">
+<programme start="20261130064539 +0530" stop="20261130071539 +0530" channel="sonypal.in">
 <title>Adaalat</title><category>Courtroom Drama</category></programme>
 </tv>
